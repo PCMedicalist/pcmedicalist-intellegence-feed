@@ -1,6 +1,7 @@
-🔐 Daily Security & Standards Brief (Nov 27)
+🔐 Daily Security & Standards Brief (Nov 28)
 
 CVE-2026-120705 — OSGeo GeoServer XML: patch OSGeo GeoServer XML and verify the fix held.
+  ↳ Immediately patch GeoServer and validate incoming XML payloads against strict schemas to prevent injection via HTTP requests
 CVE-2026-120705 — OSGeo GeoServer Incorrect Authorization: patch OSGeo GeoServer Incorrect Authorization and verify the fix held.
 CVE-2026-136716 — Drupal Core: patch Drupal Core and verify the fix held.
 CVE-2026-133303 — Mitel MiCollab XML: patch Mitel MiCollab XML and verify the fix held.

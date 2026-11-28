@@ -4,16 +4,17 @@
     <title>PCMedicalist Intelligence Feed</title>
     <link>https://github.com/PCMedicalist/pcmedicalist-intellegence-feed</link>
     <description>Daily security intelligence digests — PCMedicalist Intelligence Network</description>
-    <lastBuildDate>Sat, 28 Nov 2026 02:12:59 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 12:10:49 GMT</lastBuildDate>
     <generator>PCMedicalist</generator>
     <item>
       <title>Digest 2026-11-28</title>
       <link>https://github.com/PCMedicalist/pcmedicalist-intellegence-feed/raw/main/digests/2026/11/2026-11-28/posts.json</link>
       <guid isPermaLink="false">2026-11-28</guid>
-      <pubDate>Sat, 28 Nov 2026 02:12:59 GMT</pubDate>
-      <description>🔐 Daily Security &amp; Standards Brief (Nov 27)
+      <pubDate>Sat, 28 Nov 2026 12:10:49 GMT</pubDate>
+      <description>🔐 Daily Security &amp; Standards Brief (Nov 28)
 
 CVE-2026-120705 — OSGeo GeoServer XML: patch OSGeo GeoServer XML and verify the fix held.
+  ↳ Immediately patch GeoServer and validate incoming XML payloads against strict schemas to prevent injection via HTTP requests
 CVE-2026-120705 — OSGeo GeoServer Incorrect Authorization: patch OSGeo GeoServer Incorrect Authorization and verify the fix held.
 CVE-2026-136716 — Drupal Core: patch Drupal Core and verify the fix held.
 CVE-2026-133303 — Mitel MiCollab XML: patch Mitel MiCollab XML and verify the fix held.
@@ -23,13 +24,13 @@ That standard is what Blue-Team discipline is built on.
 
 via PCMedicalist · pcmedicalist.com/intel
 
-🧠 Engineering &amp; Research Digest (Nov 27)
+🧠 Engineering &amp; Research Digest (Nov 28)
 
 Rapid7 Named a Leader in the 2026 Gartner® Magic Quadrant™ for Integrated Securi: on our radar; correlate it with the rest of your feed.
-The Great Escape: Tradecraft insights from an agentic swarm: worth folding into your daily threat-watch if it touches your stack.
-Securing Grandma's groceries with Pierre Cadieux: we file this against the daily watch — relevant if it's in your stack.
-CrowdStrike Accelerates the Shift to the Agentic SOC: we map this into the SOC runbook we operate.
-Securing Employees&amp;rsquo; AI Use Requires a Unified Architecture: we weigh this against how agents actually fail in prod.
+Recent Trends and Tactics of Agentic AI Attacks: we weigh this against how agents actually fail in prod.
+Powering the OpenAI Daybreak Defense Factory with Wiz Security Intelligence: we weigh this against how agents actually fail in prod.
+Reprioritizing Automated Leads with CrowdStrike Signal: on our radar; correlate it with the rest of your feed.
+CVE-2026-109618 — How exposure management can help public sector prepare for PHP2Shell-like vulnerabilities: patch How exposure management can help public sector prepare for PHP2Shell-like vulnerabilities and verify the fix held.
 
 That standard is what our sentinel is built on.
 

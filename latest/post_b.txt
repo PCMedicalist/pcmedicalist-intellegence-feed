@@ -1,10 +1,10 @@
-🧠 Engineering & Research Digest (Nov 27)
+🧠 Engineering & Research Digest (Nov 28)
 
 Rapid7 Named a Leader in the 2026 Gartner® Magic Quadrant™ for Integrated Securi: on our radar; correlate it with the rest of your feed.
-The Great Escape: Tradecraft insights from an agentic swarm: worth folding into your daily threat-watch if it touches your stack.
-Securing Grandma's groceries with Pierre Cadieux: we file this against the daily watch — relevant if it's in your stack.
-CrowdStrike Accelerates the Shift to the Agentic SOC: we map this into the SOC runbook we operate.
-Securing Employees&rsquo; AI Use Requires a Unified Architecture: we weigh this against how agents actually fail in prod.
+Recent Trends and Tactics of Agentic AI Attacks: we weigh this against how agents actually fail in prod.
+Powering the OpenAI Daybreak Defense Factory with Wiz Security Intelligence: we weigh this against how agents actually fail in prod.
+Reprioritizing Automated Leads with CrowdStrike Signal: on our radar; correlate it with the rest of your feed.
+CVE-2026-109618 — How exposure management can help public sector prepare for PHP2Shell-like vulnerabilities: patch How exposure management can help public sector prepare for PHP2Shell-like vulnerabilities and verify the fix held.
 
 That standard is what our sentinel is built on.
 
