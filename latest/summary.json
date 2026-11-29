@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "social_owner": "creative_studio",
   "social_publishing": "delegated",
   "feeds_total": 39,
@@ -46,9 +46,9 @@
     "r/netsec": 0,
     "Bankr Launches": 50
   },
-  "post_a_len": 682,
-  "post_b_len": 831,
-  "post_a_x_len": 189,
+  "post_a_len": 855,
+  "post_b_len": 938,
+  "post_a_x_len": 175,
   "post_b_x_len": 242,
   "buffer_a_x": {
     "dry_run": false,

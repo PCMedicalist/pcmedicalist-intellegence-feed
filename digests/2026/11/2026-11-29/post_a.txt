@@ -1,10 +1,13 @@
-🔐 Daily Security & Standards Brief (Nov 28)
+🔐 Daily Security & Standards Brief (Nov 29)
 
 CVE-2026-133323 — Mitel MiCollab: sanitize inputs and patch Mitel MiCollab.
+  ↳ Immediately upgrade Mitel MiCollab OS to the latest patched version to remediate CVE-2026-133323 command injection risks
 CVE-2026-102895 — GPUStack: patch GPUStack and verify the fix held.
+  ↳ Apply the latest GPUStack vendor patch immediately and audit all API endpoints to enforce strict authentication controls
 CVE-2026-123158 — OpenBSD OpenSSH Unexpected Status Code or Return Value: patch OpenBSD OpenSSH Unexpected Status Code or Return Value and verify the fix held.
-  ↳ Immediately upgrade OpenSSH packages on all Linux systems to resolve CVE-2026-123158
+  ↳ Immediately upgrade OpenSSH on all affected Linux systems to the latest patched release to resolve CVE-2026-123158
 CVE-2026-116779 — SignalWire FreeSwitch Code: patch SignalWire FreeSwitch Code and verify the fix held.
+  ↳ Apply the latest security patch or upgrade SignalWire FreeSwitch immediately to mitigate the code injection risk associated with CVE-2026-116779
 CVE-2026-123218 — IBM Aspera Faspex Incorrect Authorization: patch IBM Aspera Faspex Incorrect Authorization and verify the fix held.
 
 That standard is what Blue-Team discipline is built on.
