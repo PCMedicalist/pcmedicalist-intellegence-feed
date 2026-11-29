@@ -1,0 +1,14 @@
+🧠 Engineering & Research Digest (Nov 28)
+
+Rapid7 Named a Leader in the 2026 Gartner® Magic Quadrant™ for Integrated Securi: on our radar; correlate it with the rest of your feed.
+Recent Trends and Tactics of Agentic AI Attacks: we weigh this against how agents actually fail in prod.
+Powering the OpenAI Daybreak Defense Factory with Wiz Security Intelligence: we weigh this against how agents actually fail in prod.
+Reprioritizing Automated Leads with CrowdStrike Signal: on our radar; correlate it with the rest of your feed.
+CVE-2026-109618 — How exposure management can help public sector prepare for PHP2Shell-like vulnerabilities: patch How exposure management can help public sector prepare for PHP2Shell-like vulnerabilities and verify the fix held.
+
+That standard is what our sentinel is built on.
+
+via PCMedicalist · pcmedicalist.com/intel
+Read the full briefing at app.pcmedicalist.com/intel 👇
+
+#CyberSecurity #InfoSec #CompSci
