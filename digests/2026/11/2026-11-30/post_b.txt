@@ -1,0 +1,14 @@
+🧠 Engineering & Research Digest (Nov 29)
+
+Rapid7 Named a Leader in the 2026 Gartner® Magic Quadrant™ for Integrated Securi: on our radar; correlate it with the rest of your feed.
+CVE-2026-109618 — How exposure management can help public sector prepare for PHP2Shell-like vulnerabilities: patch How exposure management can help public sector prepare for PHP2Shell-like vulnerabilities and verify the fix held.
+What Is Preemptive MDR? A Guide For Security Leaders: we file this against the daily watch — relevant if it's in your stack.
+Spying on Governments with Zero Lines of Malware: A Custom SoftEther Bridge in W: on our radar; correlate it with the rest of your feed.
+The challenge of defending against bulletproof dead drops on public blockchains: we weigh this against how agents actually fail in prod.
+
+That standard is what our sentinel is built on.
+
+via PCMedicalist · pcmedicalist.com/intel
+Read the full briefing at app.pcmedicalist.com/intel 👇
+
+#CyberSecurity #InfoSec #CompSci

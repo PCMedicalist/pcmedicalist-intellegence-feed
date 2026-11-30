@@ -1,0 +1,16 @@
+🔐 Daily Security & Standards Brief (Nov 29)
+
+CVE-2026-116779 — SignalWire FreeSwitch Code: patch SignalWire FreeSwitch Code and verify the fix held.
+CVE-2026-123218 — IBM Aspera Faspex Incorrect Authorization: patch IBM Aspera Faspex Incorrect Authorization and verify the fix held.
+  ↳ Immediately apply the latest vendor patch for IBM Aspera Faspex to remediate unauthorized access risks from CVE-2026-123218
+CVE-2026-19868 — SonicWall SonicOS SSLVPN Use of Single-factor Authentication: patch SonicWall SonicOS SSLVPN Use of Single-factor Authentication and verify the fix held.
+CVE-2024-27834 — Apple Multiple Products: patch Apple Multiple Products and verify the fix held.
+  ↳ Immediately apply the latest macOS system updates to patch CVE-2024-27834 improper authentication flaws on affected devices
+New features for RFC-Editor.org: relevant if your stack touches the standard.
+
+That standard is what Blue-Team discipline is built on.
+
+via PCMedicalist · pcmedicalist.com/intel
+Read the full briefing at app.pcmedicalist.com/intel 👇
+
+#CyberSecurity #InfoSec
