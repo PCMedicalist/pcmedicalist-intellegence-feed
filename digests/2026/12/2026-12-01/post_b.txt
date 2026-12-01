@@ -1,0 +1,15 @@
+🧠 Engineering & Research Digest (Nov 30)
+
+The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting: worth folding into your daily threat-watch if it touches your stack.
+Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview: we file this against the daily watch — relevant if it's in your stack.
+  ↳ Deploy the Wiz Workstation Sensor in public preview to secure agentic endpoints and enhance visibility into workstation security posture
+Closing the Cloud Security Loop: From Detection to Prevention: on our radar; correlate it with the rest of your feed.
+CVE-2026-125958 — CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages: patch CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages and verify the fix held.
+Wiz at Re:Invent: Secure AI with the breadth, depth, and speed it demands: we weigh this against how agents actually fail in prod.
+
+That standard is what our sentinel is built on.
+
+via PCMedicalist · pcmedicalist.com/intel
+Read the full briefing at app.pcmedicalist.com/intel 👇
+
+#CyberSecurity #InfoSec #CompSci

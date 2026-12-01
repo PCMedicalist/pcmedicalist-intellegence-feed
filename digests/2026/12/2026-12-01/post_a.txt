@@ -1,0 +1,15 @@
+🔐 Daily Security & Standards Brief (Nov 30)
+
+IETF Wiki and Notes update: we map this into our hardening baseline.
+CVE-2026-125160 — TYPO3 CMS Information Disclosure: patch TYPO3 CMS Information Disclosure and verify the fix held.
+CVE-2026-61500 — Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG): patch Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) and verify the fix held.
+CVE-2024-27834 — Apple Multiple Products: patch Apple Multiple Products and verify the fix held.
+  ↳ Immediately update all macOS systems to the latest version to patch CVE-2024-27834 and mitigate improper authentication risks
+New features for RFC-Editor.org: relevant if your stack touches the standard.
+
+That standard is what Blue-Team discipline is built on.
+
+via PCMedicalist · pcmedicalist.com/intel
+Read the full briefing at app.pcmedicalist.com/intel 👇
+
+#CyberSecurity #InfoSec
