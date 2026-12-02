@@ -1,0 +1,15 @@
+🧠 Engineering & Research Digest (Dec 01)
+
+Pushing the Boundaries of PPL: EDR Tampering via PPLhost: worth folding into your daily threat-watch if it touches your stack.
+  ↳ Monitor and block PowerShell host processes attempting to disable or tamper with installed EDR agent binaries on Windows systems
+Anthropic's lattice cryptography papers: Frequently asked questions about what t: worth folding into your daily threat-watch if it touches your stack.
+Black October and This Moment in Cybersecurity: we file this against the daily watch — relevant if it's in your stack.
+How to turn legacy remediation playbooks into AI agents and share them with ever: we weigh this against how agents actually fail in prod.
+Wiz Green Agent is now generally available: Remediate risks at AI speed: we weigh this against how agents actually fail in prod.
+
+That standard is what our sentinel is built on.
+
+via PCMedicalist · pcmedicalist.com/intel
+Read the full briefing at app.pcmedicalist.com/intel 👇
+
+#InfoSec #CompSci
