@@ -1,0 +1,14 @@
+🔐 Daily Security & Standards Brief (Dec 03)
+
+IETF 126 Highlights: worth a read if you ship against the spec.
+IETF 126 post-meeting survey: what we heard: worth a read if you ship against the spec.
+Meet our new IETF NOC Lead: worth a read if you ship against the spec.
+Secretariat restructuring and staffing update: worth a read if you ship against the spec.
+IETF Community Survey 2025: we map this into our hardening baseline.
+
+That standard is what Blue-Team discipline is built on.
+
+via PCMedicalist · pcmedicalist.com/intel
+Read the full briefing at app.pcmedicalist.com/intel 👇
+
+#CyberSecurity #InfoSec
