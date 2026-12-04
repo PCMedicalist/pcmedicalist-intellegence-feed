@@ -1,4 +1,4 @@
-🔐 Daily Security & Standards Brief (Dec 03)
+🔐 Daily Security & Standards Brief (Dec 04)
 
 CVE-2026-87887 — Acronis Acronis Backup Incorrect Authorization: patch Acronis Acronis Backup Incorrect Authorization and verify the fix held.
 IETF Community Survey 2025: we map this into our hardening baseline.

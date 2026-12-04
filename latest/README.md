@@ -5,13 +5,13 @@
 
 - **Date:** 2026-12-04
 - **Feeds ingested:** 39
-- **Items raw → deduped:** 4186 → 4124
+- **Items raw → deduped:** 4203 → 4140
 - **Full digest:** `digests/2026/12/2026-12-04/`
 
 ## Post A — Standards / Gov / Crypto / Vuln / Supply-Chain / AI-Sec
 
 ```
-🔐 Daily Security & Standards Brief (Dec 03)
+🔐 Daily Security & Standards Brief (Dec 04)
 
 CVE-2026-87887 — Acronis Acronis Backup Incorrect Authorization: patch Acronis Acronis Backup Incorrect Authorization and verify the fix held.
 IETF Community Survey 2025: we map this into our hardening baseline.
@@ -27,13 +27,13 @@ via PCMedicalist · pcmedicalist.com/intel
 ## Post B — CS / News / Vendor / Dev / Community
 
 ```
-🧠 Engineering & Research Digest (Dec 03)
+🧠 Engineering & Research Digest (Dec 04)
 
-Assess your post-quantum readiness with Tenable One: worth folding into your daily threat-watch if it touches your stack.
-The Risk of Consumer-to-Corporate Re-Sent Emails: we weigh this against how agents actually fail in prod.
-Wiz for PQC Readiness: From Cryptographic Inventory to Enforced Migration: patch Wiz for PQC Readiness: From Cryptographic Inventory to Enforced Migration and verify the fix held.
-The Good Chocolate: we file this against the daily watch — relevant if it's in your stack.
 Wiz AIDR: Evolving Detection and Response for the Agentic Era: we weigh this against how agents actually fail in prod.
+AI, Attacker Behavior, And Cyber Risk: A Look Ahead To Our 2027 Predictions Webi: we weigh this against how agents actually fail in prod.
+CVE-2012-1823 — A costly disconnect between marketed: patch A costly disconnect between marketed and verify the fix held.
+Countering AI with AI: Reconstructing UAT-10147’s observed operational attack ch: we weigh this against how agents actually fail in prod.
+Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today: we file this against the daily watch — relevant if it's in your stack.
 
 That standard is what our sentinel is built on.
 
