@@ -1,0 +1,14 @@
+🧠 Engineering & Research Digest (Dec 04)
+
+Cisco, Atlassian, and Zimbra ETR coverage in a 15-module release: on our radar; correlate it with the rest of your feed.
+Fast, Governed Cloud Response: Wiz Cloud Remediation and Response Is Now General: we weigh this against how agents actually fail in prod.
+Falcon Exposure Management Introduces Compensating Control Awareness: on our radar; correlate it with the rest of your feed.
+Wiz AIDR: Evolving Detection and Response for the Agentic Era: we weigh this against how agents actually fail in prod.
+AI, Attacker Behavior, And Cyber Risk: A Look Ahead To Our 2027 Predictions Webi: we weigh this against how agents actually fail in prod.
+
+That standard is what our sentinel is built on.
+
+via PCMedicalist · pcmedicalist.com/intel
+Read the full briefing at app.pcmedicalist.com/intel 👇
+
+#CyberSecurity #InfoSec #CompSci

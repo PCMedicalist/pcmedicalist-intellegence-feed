@@ -4,8 +4,38 @@
     <title>PCMedicalist Intelligence Feed</title>
     <link>https://github.com/PCMedicalist/pcmedicalist-intellegence-feed</link>
     <description>Daily security intelligence digests — PCMedicalist Intelligence Network</description>
-    <lastBuildDate>Fri, 04 Dec 2026 12:10:23 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 02:10:53 GMT</lastBuildDate>
     <generator>PCMedicalist</generator>
+    <item>
+      <title>Digest 2026-12-05</title>
+      <link>https://github.com/PCMedicalist/pcmedicalist-intellegence-feed/raw/main/digests/2026/12/2026-12-05/posts.json</link>
+      <guid isPermaLink="false">2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 02:10:53 GMT</pubDate>
+      <description>🔐 Daily Security &amp; Standards Brief (Dec 04)
+
+IETF 127 Highlights: we map this into our hardening baseline.
+CVE-2026-139934 — Microsoft Azure API Management Incorrect Authorization: patch Microsoft Azure API Management Incorrect Authorization and verify the fix held.
+CVE-2026-80325 — Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource: patch Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource and verify the fix held.
+  ↳ Apply the latest Ping Identity security update for PingIDM and audit resource permissions to remediate incorrect assignment vulnerabilities immediately
+CVE-2026-80326 — Ping Identity PingIDM: patch Ping Identity PingIDM and verify the fix held.
+Suggested IETF 126 Sessions for Getting Familiar with New Topics: relevant if your stack touches the standard.
+
+That standard is what Blue-Team discipline is built on.
+
+via PCMedicalist · pcmedicalist.com/intel
+
+🧠 Engineering &amp; Research Digest (Dec 04)
+
+Cisco, Atlassian, and Zimbra ETR coverage in a 15-module release: on our radar; correlate it with the rest of your feed.
+Fast, Governed Cloud Response: Wiz Cloud Remediation and Response Is Now General: we weigh this against how agents actually fail in prod.
+Falcon Exposure Management Introduces Compensating Control Awareness: on our radar; correlate it with the rest of your feed.
+Wiz AIDR: Evolving Detection and Response for the Agentic Era: we weigh this against how agents actually fail in prod.
+AI, Attacker Behavior, And Cyber Risk: A Look Ahead To Our 2027 Predictions Webi: we weigh this against how agents actually fail in prod.
+
+That standard is what our sentinel is built on.
+
+via PCMedicalist · pcmedicalist.com/intel</description>
+    </item>
     <item>
       <title>Digest 2026-12-04</title>
       <link>https://github.com/PCMedicalist/pcmedicalist-intellegence-feed/raw/main/digests/2026/12/2026-12-04/posts.json</link>

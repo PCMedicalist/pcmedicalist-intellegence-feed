@@ -1,0 +1,15 @@
+🔐 Daily Security & Standards Brief (Dec 04)
+
+IETF 127 Highlights: we map this into our hardening baseline.
+CVE-2026-139934 — Microsoft Azure API Management Incorrect Authorization: patch Microsoft Azure API Management Incorrect Authorization and verify the fix held.
+CVE-2026-80325 — Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource: patch Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource and verify the fix held.
+  ↳ Apply the latest Ping Identity security update for PingIDM and audit resource permissions to remediate incorrect assignment vulnerabilities immediately
+CVE-2026-80326 — Ping Identity PingIDM: patch Ping Identity PingIDM and verify the fix held.
+Suggested IETF 126 Sessions for Getting Familiar with New Topics: relevant if your stack touches the standard.
+
+That standard is what Blue-Team discipline is built on.
+
+via PCMedicalist · pcmedicalist.com/intel
+Read the full briefing at app.pcmedicalist.com/intel 👇
+
+#CyberSecurity #InfoSec
