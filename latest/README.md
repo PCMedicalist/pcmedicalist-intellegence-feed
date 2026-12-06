@@ -1,24 +1,23 @@
-# Latest Digest — 2026-12-05
+# Latest Digest — 2026-12-06
 
 > Rolling snapshot of the most recent PCMedicalist Intelligence Feed digest.
 > Source of truth lives in `digests/`. This file is regenerated every run.
 
-- **Date:** 2026-12-05
+- **Date:** 2026-12-06
 - **Feeds ingested:** 39
 - **Items raw → deduped:** 4210 → 4146
-- **Full digest:** `digests/2026/12/2026-12-05/`
+- **Full digest:** `digests/2026/12/2026-12-06/`
 
 ## Post A — Standards / Gov / Crypto / Vuln / Supply-Chain / AI-Sec
 
 ```
 🔐 Daily Security & Standards Brief (Dec 05)
 
-IETF 127 Highlights: we map this into our hardening baseline.
-CVE-2026-139934 — Microsoft Azure API Management Incorrect Authorization: patch Microsoft Azure API Management Incorrect Authorization and verify the fix held.
-CVE-2026-80325 — Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource: patch Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource and verify the fix held.
-  ↳ Immediately apply the vendor security update for PingIDM and audit critical resource permissions to enforce least privilege access
 CVE-2026-80326 — Ping Identity PingIDM: patch Ping Identity PingIDM and verify the fix held.
 Suggested IETF 126 Sessions for Getting Familiar with New Topics: relevant if your stack touches the standard.
+IETF LLC Board Retreat 2026: relevant if your stack touches the standard.
+IETF Administration LLC 2025 Annual Financial Audit: relevant if your stack touches the standard.
+New RFC Editor website is live: relevant if your stack touches the standard.
 
 That standard is what Blue-Team discipline is built on.
 

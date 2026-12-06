@@ -4,8 +4,37 @@
     <title>PCMedicalist Intelligence Feed</title>
     <link>https://github.com/PCMedicalist/pcmedicalist-intellegence-feed</link>
     <description>Daily security intelligence digests — PCMedicalist Intelligence Network</description>
-    <lastBuildDate>Sat, 05 Dec 2026 12:09:48 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 02:09:58 GMT</lastBuildDate>
     <generator>PCMedicalist</generator>
+    <item>
+      <title>Digest 2026-12-06</title>
+      <link>https://github.com/PCMedicalist/pcmedicalist-intellegence-feed/raw/main/digests/2026/12/2026-12-06/posts.json</link>
+      <guid isPermaLink="false">2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 02:09:58 GMT</pubDate>
+      <description>🔐 Daily Security &amp; Standards Brief (Dec 05)
+
+CVE-2026-80326 — Ping Identity PingIDM: patch Ping Identity PingIDM and verify the fix held.
+Suggested IETF 126 Sessions for Getting Familiar with New Topics: relevant if your stack touches the standard.
+IETF LLC Board Retreat 2026: relevant if your stack touches the standard.
+IETF Administration LLC 2025 Annual Financial Audit: relevant if your stack touches the standard.
+New RFC Editor website is live: relevant if your stack touches the standard.
+
+That standard is what Blue-Team discipline is built on.
+
+via PCMedicalist · pcmedicalist.com/intel
+
+🧠 Engineering &amp; Research Digest (Dec 05)
+
+AI, Attacker Behavior, And Cyber Risk: A Look Ahead To Our 2027 Predictions Webi: we weigh this against how agents actually fail in prod.
+CVE-2012-1823 — A costly disconnect between marketed: patch A costly disconnect between marketed and verify the fix held.
+Countering AI with AI: Reconstructing UAT-10147’s observed operational attack ch: we weigh this against how agents actually fail in prod.
+Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today: we file this against the daily watch — relevant if it's in your stack.
+CrowdStrike Named a Leader in the 2026 Frost Radar&amp;trade; for Endpoint Security: on our radar; correlate it with the rest of your feed.
+
+That standard is what our sentinel is built on.
+
+via PCMedicalist · pcmedicalist.com/intel</description>
+    </item>
     <item>
       <title>Digest 2026-12-05</title>
       <link>https://github.com/PCMedicalist/pcmedicalist-intellegence-feed/raw/main/digests/2026/12/2026-12-05/posts.json</link>
