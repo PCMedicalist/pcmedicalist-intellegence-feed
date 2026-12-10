@@ -1,0 +1,14 @@
+🧠 Engineering & Research Digest (Dec 10)
+
+CVE-2026-142748 — CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed): patch CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed) and verify the fix held.
+CVE-2026-142748 — NemesIIS: Critical Unauthenticated: patch NemesIIS: Critical Unauthenticated and verify the fix held.
+How Agentic AI Is Changing the Healthcare Cyberthreat Landscape: we weigh this against how agents actually fail in prod.
+Introducing Wiz Vulnerability Intel Exchange, powered by OpenVEX: patch Introducing Wiz and verify the fix held.
+CVE-2017-7269 — CVE-2026-142748 (NemesIIS): Frequently Asked Questions About: patch CVE-2026-142748 (NemesIIS): Frequently Asked Questions About immediately — RCE exposure.
+
+That standard is what our sentinel is built on.
+
+via PCMedicalist · pcmedicalist.com/intel
+Read the full briefing at app.pcmedicalist.com/intel 👇
+
+#CyberSecurity #InfoSec #CompSci

@@ -4,8 +4,37 @@
     <title>PCMedicalist Intelligence Feed</title>
     <link>https://github.com/PCMedicalist/pcmedicalist-intellegence-feed</link>
     <description>Daily security intelligence digests — PCMedicalist Intelligence Network</description>
-    <lastBuildDate>Sun, 06 Dec 2026 02:09:58 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:59:15 GMT</lastBuildDate>
     <generator>PCMedicalist</generator>
+    <item>
+      <title>Digest 2026-12-10</title>
+      <link>https://github.com/PCMedicalist/pcmedicalist-intellegence-feed/raw/main/digests/2026/12/2026-12-10/posts.json</link>
+      <guid isPermaLink="false">2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 06:59:15 GMT</pubDate>
+      <description>🔐 Daily Security &amp; Standards Brief (Dec 10)
+
+CVE-2026-23871 — Meta Platforms WhatsApp: patch Meta Platforms WhatsApp and verify the fix held.
+CVE-2026-52910 — Linux Kernel BPF Reuseport Race Condition: patch Linux Kernel BPF Reuseport Race Condition and verify the fix held.
+CVE-2026-142748 — Microsoft .NET Framework Code: patch Microsoft .NET Framework Code and verify the fix held.
+CVE-2026-145717 — F5 BIG-IP APM: patch F5 BIG-IP APM and verify the fix held.
+CVE-2026-144435 — F5 AI Guardrails and Red Team Server-Side Request Forgery: patch F5 AI Guardrails and Red Team Server-Side Request Forgery and verify the fix held.
+
+That standard is what Blue-Team discipline is built on.
+
+via PCMedicalist · pcmedicalist.com/intel
+
+🧠 Engineering &amp; Research Digest (Dec 10)
+
+CVE-2026-142748 — CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed): patch CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed) and verify the fix held.
+CVE-2026-142748 — NemesIIS: Critical Unauthenticated: patch NemesIIS: Critical Unauthenticated and verify the fix held.
+How Agentic AI Is Changing the Healthcare Cyberthreat Landscape: we weigh this against how agents actually fail in prod.
+Introducing Wiz Vulnerability Intel Exchange, powered by OpenVEX: patch Introducing Wiz and verify the fix held.
+CVE-2017-7269 — CVE-2026-142748 (NemesIIS): Frequently Asked Questions About: patch CVE-2026-142748 (NemesIIS): Frequently Asked Questions About immediately — RCE exposure.
+
+That standard is what our sentinel is built on.
+
+via PCMedicalist · pcmedicalist.com/intel</description>
+    </item>
     <item>
       <title>Digest 2026-12-06</title>
       <link>https://github.com/PCMedicalist/pcmedicalist-intellegence-feed/raw/main/digests/2026/12/2026-12-06/posts.json</link>

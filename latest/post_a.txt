@@ -1,10 +1,10 @@
-🔐 Daily Security & Standards Brief (Dec 05)
+🔐 Daily Security & Standards Brief (Dec 10)
 
-CVE-2026-80326 — Ping Identity PingIDM: patch Ping Identity PingIDM and verify the fix held.
-Suggested IETF 126 Sessions for Getting Familiar with New Topics: relevant if your stack touches the standard.
-IETF LLC Board Retreat 2026: relevant if your stack touches the standard.
-IETF Administration LLC 2025 Annual Financial Audit: relevant if your stack touches the standard.
-New RFC Editor website is live: relevant if your stack touches the standard.
+CVE-2026-23871 — Meta Platforms WhatsApp: patch Meta Platforms WhatsApp and verify the fix held.
+CVE-2026-52910 — Linux Kernel BPF Reuseport Race Condition: patch Linux Kernel BPF Reuseport Race Condition and verify the fix held.
+CVE-2026-142748 — Microsoft .NET Framework Code: patch Microsoft .NET Framework Code and verify the fix held.
+CVE-2026-145717 — F5 BIG-IP APM: patch F5 BIG-IP APM and verify the fix held.
+CVE-2026-144435 — F5 AI Guardrails and Red Team Server-Side Request Forgery: patch F5 AI Guardrails and Red Team Server-Side Request Forgery and verify the fix held.
 
 That standard is what Blue-Team discipline is built on.
 

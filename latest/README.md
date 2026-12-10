@@ -1,23 +1,23 @@
-# Latest Digest — 2026-12-06
+# Latest Digest — 2026-12-10
 
 > Rolling snapshot of the most recent PCMedicalist Intelligence Feed digest.
 > Source of truth lives in `digests/`. This file is regenerated every run.
 
-- **Date:** 2026-12-06
+- **Date:** 2026-12-10
 - **Feeds ingested:** 39
 - **Items raw → deduped:** 4210 → 4146
-- **Full digest:** `digests/2026/12/2026-12-06/`
+- **Full digest:** `digests/2026/12/2026-12-10/`
 
 ## Post A — Standards / Gov / Crypto / Vuln / Supply-Chain / AI-Sec
 
 ```
-🔐 Daily Security & Standards Brief (Dec 05)
+🔐 Daily Security & Standards Brief (Dec 10)
 
-CVE-2026-80326 — Ping Identity PingIDM: patch Ping Identity PingIDM and verify the fix held.
-Suggested IETF 126 Sessions for Getting Familiar with New Topics: relevant if your stack touches the standard.
-IETF LLC Board Retreat 2026: relevant if your stack touches the standard.
-IETF Administration LLC 2025 Annual Financial Audit: relevant if your stack touches the standard.
-New RFC Editor website is live: relevant if your stack touches the standard.
+CVE-2026-23871 — Meta Platforms WhatsApp: patch Meta Platforms WhatsApp and verify the fix held.
+CVE-2026-52910 — Linux Kernel BPF Reuseport Race Condition: patch Linux Kernel BPF Reuseport Race Condition and verify the fix held.
+CVE-2026-142748 — Microsoft .NET Framework Code: patch Microsoft .NET Framework Code and verify the fix held.
+CVE-2026-145717 — F5 BIG-IP APM: patch F5 BIG-IP APM and verify the fix held.
+CVE-2026-144435 — F5 AI Guardrails and Red Team Server-Side Request Forgery: patch F5 AI Guardrails and Red Team Server-Side Request Forgery and verify the fix held.
 
 That standard is what Blue-Team discipline is built on.
 
@@ -27,13 +27,13 @@ via PCMedicalist · pcmedicalist.com/intel
 ## Post B — CS / News / Vendor / Dev / Community
 
 ```
-🧠 Engineering & Research Digest (Dec 05)
+🧠 Engineering & Research Digest (Dec 10)
 
-AI, Attacker Behavior, And Cyber Risk: A Look Ahead To Our 2027 Predictions Webi: we weigh this against how agents actually fail in prod.
-CVE-2012-1823 — A costly disconnect between marketed: patch A costly disconnect between marketed and verify the fix held.
-Countering AI with AI: Reconstructing UAT-10147’s observed operational attack ch: we weigh this against how agents actually fail in prod.
-Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today: we file this against the daily watch — relevant if it's in your stack.
-CrowdStrike Named a Leader in the 2026 Frost Radar&trade; for Endpoint Security: on our radar; correlate it with the rest of your feed.
+CVE-2026-142748 — CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed): patch CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed) and verify the fix held.
+CVE-2026-142748 — NemesIIS: Critical Unauthenticated: patch NemesIIS: Critical Unauthenticated and verify the fix held.
+How Agentic AI Is Changing the Healthcare Cyberthreat Landscape: we weigh this against how agents actually fail in prod.
+Introducing Wiz Vulnerability Intel Exchange, powered by OpenVEX: patch Introducing Wiz and verify the fix held.
+CVE-2017-7269 — CVE-2026-142748 (NemesIIS): Frequently Asked Questions About: patch CVE-2026-142748 (NemesIIS): Frequently Asked Questions About immediately — RCE exposure.
 
 That standard is what our sentinel is built on.
 

@@ -1,0 +1,14 @@
+🔐 Daily Security & Standards Brief (Dec 10)
+
+CVE-2026-23871 — Meta Platforms WhatsApp: patch Meta Platforms WhatsApp and verify the fix held.
+CVE-2026-52910 — Linux Kernel BPF Reuseport Race Condition: patch Linux Kernel BPF Reuseport Race Condition and verify the fix held.
+CVE-2026-142748 — Microsoft .NET Framework Code: patch Microsoft .NET Framework Code and verify the fix held.
+CVE-2026-145717 — F5 BIG-IP APM: patch F5 BIG-IP APM and verify the fix held.
+CVE-2026-144435 — F5 AI Guardrails and Red Team Server-Side Request Forgery: patch F5 AI Guardrails and Red Team Server-Side Request Forgery and verify the fix held.
+
+That standard is what Blue-Team discipline is built on.
+
+via PCMedicalist · pcmedicalist.com/intel
+Read the full briefing at app.pcmedicalist.com/intel 👇
+
+#CyberSecurity #InfoSec
