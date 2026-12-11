@@ -1,10 +1,10 @@
 🔐 Daily Security & Standards Brief (Dec 10)
 
+CVE-2026-136858 — JetBrains TeamCity: enforce auth checks and patch JetBrains TeamCity.
+CVE-2026-147577 — Fortinet FortiAnalyzer and FortiManager: patch Fortinet FortiAnalyzer and FortiManager and verify the fix held.
+CVE-2026-0342 — Palo Alto PAN-OS: patch Palo Alto PAN-OS and verify the fix held.
+CVE-2026-105519 — Microsoft Windows: patch Microsoft Windows and verify the fix held.
 CVE-2026-23871 — Meta Platforms WhatsApp: patch Meta Platforms WhatsApp and verify the fix held.
-CVE-2026-52910 — Linux Kernel BPF Reuseport Race Condition: patch Linux Kernel BPF Reuseport Race Condition and verify the fix held.
-CVE-2026-142748 — Microsoft .NET Framework Code: patch Microsoft .NET Framework Code and verify the fix held.
-CVE-2026-145717 — F5 BIG-IP APM: patch F5 BIG-IP APM and verify the fix held.
-CVE-2026-144435 — F5 AI Guardrails and Red Team Server-Side Request Forgery: patch F5 AI Guardrails and Red Team Server-Side Request Forgery and verify the fix held.
 
 That standard is what Blue-Team discipline is built on.
 
