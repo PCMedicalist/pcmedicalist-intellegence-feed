@@ -1,12 +1,11 @@
 🔐 Daily Security & Standards Brief (Dec 11)
 
+CVE-2026-140097 — Vite: patch Vite and verify the fix held.
 CVE-2026-136858 — JetBrains TeamCity: enforce auth checks and patch JetBrains TeamCity.
-  ↳ Upgrade JetBrains TeamCity to the latest patched version immediately to mitigate CVE-2026-136858 authorization bypass risks
+  ↳ Immediately upgrade JetBrains TeamCity to the latest patched version and audit all user-controlled key configurations to prevent unauthorized access
 CVE-2026-147577 — Fortinet FortiAnalyzer and FortiManager: patch Fortinet FortiAnalyzer and FortiManager and verify the fix held.
 CVE-2026-0342 — Palo Alto PAN-OS: patch Palo Alto PAN-OS and verify the fix held.
 CVE-2026-105519 — Microsoft Windows: patch Microsoft Windows and verify the fix held.
-  ↳ Apply the latest Microsoft Windows security update immediately to remediate improper path resolution vulnerabilities in .NET environments
-CVE-2026-23871 — Meta Platforms WhatsApp: patch Meta Platforms WhatsApp and verify the fix held.
 
 That standard is what Blue-Team discipline is built on.
 

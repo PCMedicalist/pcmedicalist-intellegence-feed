@@ -2,9 +2,40 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>PCMedicalist Intelligence Feed</title>
   <id>tag:pcmedicalist.com,2026:intel-feed</id>
-  <updated>2026-12-11T12:10:46Z</updated>
+  <updated>2026-12-12T02:09:01Z</updated>
   <link rel="self" href="https://github.com/PCMedicalist/pcmedicalist-intellegence-feed/raw/main/atom.xml"/>
   <subtitle>Daily security intelligence digests — PCMedicalist Intelligence Network</subtitle>
+  <entry>
+    <title>Digest 2026-12-12</title>
+    <id>tag:pcmedicalist.com,2026:intel-feed:2026-12-12</id>
+    <updated>2026-12-12T02:09:01Z</updated>
+    <link href="https://github.com/PCMedicalist/pcmedicalist-intellegence-feed/raw/main/digests/2026/12/2026-12-12/posts.json"/>
+    <summary>Security intelligence digest for 2026-12-12</summary>
+    <content type="text">🔐 Daily Security &amp; Standards Brief (Dec 11)
+
+CVE-2026-140097 — Vite: patch Vite and verify the fix held.
+CVE-2026-136858 — JetBrains TeamCity: enforce auth checks and patch JetBrains TeamCity.
+  ↳ Immediately upgrade JetBrains TeamCity to the latest patched version and audit all user-controlled key configurations to prevent unauthorized access
+CVE-2026-147577 — Fortinet FortiAnalyzer and FortiManager: patch Fortinet FortiAnalyzer and FortiManager and verify the fix held.
+CVE-2026-0342 — Palo Alto PAN-OS: patch Palo Alto PAN-OS and verify the fix held.
+CVE-2026-105519 — Microsoft Windows: patch Microsoft Windows and verify the fix held.
+
+That standard is what Blue-Team discipline is built on.
+
+via PCMedicalist · pcmedicalist.com/intel
+
+🧠 Engineering &amp; Research Digest (Dec 11)
+
+CVE-2026-105519 — NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11): patch NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11) and verify the fix held.
+CVE-2026-142748 — Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero: patch Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero and verify the fix held.
+CVE-2026-142748 — Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor: patch Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor and verify the fix held.
+Introducing Wiz Supply Chain Gateway: we trace this against our dependency inventory.
+2027 Cybersecurity Predictions: AI, Attackers, and Exposure: we weigh this against how agents actually fail in prod.
+
+That standard is what our sentinel is built on.
+
+via PCMedicalist · pcmedicalist.com/intel</content>
+  </entry>
   <entry>
     <title>Digest 2026-12-11</title>
     <id>tag:pcmedicalist.com,2026:intel-feed:2026-12-11</id>
