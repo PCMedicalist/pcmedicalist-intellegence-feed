@@ -1,4 +1,4 @@
-🧠 Engineering & Research Digest (Dec 11)
+🧠 Engineering & Research Digest (Dec 12)
 
 CVE-2026-105519 — NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11): patch NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11) and verify the fix held.
 CVE-2026-142748 — Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero: patch Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero and verify the fix held.
