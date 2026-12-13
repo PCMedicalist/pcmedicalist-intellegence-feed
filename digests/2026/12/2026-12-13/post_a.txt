@@ -1,13 +1,10 @@
-🔐 Daily Security & Standards Brief (Dec 12)
+🔐 Daily Security & Standards Brief (Dec 13)
 
-CVE-2026-142748 — Microsoft .NET Framework Code: patch Microsoft .NET Framework Code and verify the fix held.
-  ↳ Patch all affected Microsoft .NET Framework installations immediately using the latest cumulative update released by Microsoft
 CVE-2026-145717 — F5 BIG-IP APM: patch F5 BIG-IP APM and verify the fix held.
 CVE-2026-144435 — F5 AI Guardrails and Red Team Server-Side Request Forgery: patch F5 AI Guardrails and Red Team Server-Side Request Forgery and verify the fix held.
 CVE-2026-131530 — Cisco Secure Email Gateway: patch Cisco Secure Email Gateway and verify the fix held.
-  ↳ Upgrade the Cisco Secure Email Gateway to the latest patched version from Cisco immediately to mitigate CVE-2026-131530
 CVE-2026-145693 — Microsoft Exchange Server: sanitize output and patch Microsoft Exchange Server.
-  ↳ Immediately apply the latest Microsoft Exchange Server security update to patch this cross-site scripting vulnerability
+CVE-2026-80326 — Ping Identity PingIDM: patch Ping Identity PingIDM and verify the fix held.
 
 That standard is what Blue-Team discipline is built on.
 

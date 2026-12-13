@@ -1,10 +1,10 @@
-🧠 Engineering & Research Digest (Dec 12)
+🧠 Engineering & Research Digest (Dec 13)
 
-CVE-2026-142748 — Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero: patch Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero and verify the fix held.
-CVE-2026-142748 — Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor: patch Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor and verify the fix held.
-Introducing Wiz Supply Chain Gateway: we trace this against our dependency inventory.
-2027 Cybersecurity Predictions: AI, Attackers, and Exposure: we weigh this against how agents actually fail in prod.
 How critical infrastructure organizations can withstand, contain, and recover fr: we weigh this against how agents actually fail in prod.
+Post-quantum Readiness Starts With Visibility: What Rapid7 Vulnerability Managem: patch Post-quantum Readiness Starts With Visibility: What Rapid7 and verify the fix held.
+Planning for the holidays, and your next cybersecurity event: on our radar; correlate it with the rest of your feed.
+SantAI Fraud: How Stolen Data and AI Make Christmas Scams Harder to Spot: we weigh this against how agents actually fail in prod.
+Put Your Security Data to Work in the AI Tools You Choose: we weigh this against how agents actually fail in prod.
 
 That standard is what our sentinel is built on.
 
