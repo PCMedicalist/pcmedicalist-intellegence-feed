@@ -1,23 +1,23 @@
-# Latest Digest — 2026-12-13
+# Latest Digest — 2026-12-14
 
 > Rolling snapshot of the most recent PCMedicalist Intelligence Feed digest.
 > Source of truth lives in `digests/`. This file is regenerated every run.
 
-- **Date:** 2026-12-13
+- **Date:** 2026-12-14
 - **Feeds ingested:** 39
 - **Items raw → deduped:** 4250 → 4178
-- **Full digest:** `digests/2026/12/2026-12-13/`
+- **Full digest:** `digests/2026/12/2026-12-14/`
 
 ## Post A — Standards / Gov / Crypto / Vuln / Supply-Chain / AI-Sec
 
 ```
 🔐 Daily Security & Standards Brief (Dec 13)
 
-CVE-2026-145717 — F5 BIG-IP APM: patch F5 BIG-IP APM and verify the fix held.
-CVE-2026-144435 — F5 AI Guardrails and Red Team Server-Side Request Forgery: patch F5 AI Guardrails and Red Team Server-Side Request Forgery and verify the fix held.
-CVE-2026-131530 — Cisco Secure Email Gateway: patch Cisco Secure Email Gateway and verify the fix held.
-CVE-2026-145693 — Microsoft Exchange Server: sanitize output and patch Microsoft Exchange Server.
 CVE-2026-80326 — Ping Identity PingIDM: patch Ping Identity PingIDM and verify the fix held.
+Suggested IETF 126 Sessions for Getting Familiar with New Topics: relevant if your stack touches the standard.
+IETF LLC Board Retreat 2026: relevant if your stack touches the standard.
+IETF Administration LLC 2025 Annual Financial Audit: relevant if your stack touches the standard.
+New RFC Editor website is live: relevant if your stack touches the standard.
 
 That standard is what Blue-Team discipline is built on.
 
