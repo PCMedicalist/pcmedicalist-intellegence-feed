@@ -1,4 +1,4 @@
-🔐 Daily Security & Standards Brief (Dec 13)
+🔐 Daily Security & Standards Brief (Dec 14)
 
 CVE-2026-80326 — Ping Identity PingIDM: patch Ping Identity PingIDM and verify the fix held.
 Suggested IETF 126 Sessions for Getting Familiar with New Topics: relevant if your stack touches the standard.

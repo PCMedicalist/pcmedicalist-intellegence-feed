@@ -5,13 +5,13 @@
 
 - **Date:** 2026-12-14
 - **Feeds ingested:** 39
-- **Items raw → deduped:** 4250 → 4178
+- **Items raw → deduped:** 4250 → 4177
 - **Full digest:** `digests/2026/12/2026-12-14/`
 
 ## Post A — Standards / Gov / Crypto / Vuln / Supply-Chain / AI-Sec
 
 ```
-🔐 Daily Security & Standards Brief (Dec 13)
+🔐 Daily Security & Standards Brief (Dec 14)
 
 CVE-2026-80326 — Ping Identity PingIDM: patch Ping Identity PingIDM and verify the fix held.
 Suggested IETF 126 Sessions for Getting Familiar with New Topics: relevant if your stack touches the standard.
@@ -27,13 +27,13 @@ via PCMedicalist · pcmedicalist.com/intel
 ## Post B — CS / News / Vendor / Dev / Community
 
 ```
-🧠 Engineering & Research Digest (Dec 13)
+🧠 Engineering & Research Digest (Dec 14)
 
 How critical infrastructure organizations can withstand, contain, and recover fr: we weigh this against how agents actually fail in prod.
-Post-quantum Readiness Starts With Visibility: What Rapid7 Vulnerability Managem: patch Post-quantum Readiness Starts With Visibility: What Rapid7 and verify the fix held.
-Planning for the holidays, and your next cybersecurity event: on our radar; correlate it with the rest of your feed.
-SantAI Fraud: How Stolen Data and AI Make Christmas Scams Harder to Spot: we weigh this against how agents actually fail in prod.
-Put Your Security Data to Work in the AI Tools You Choose: we weigh this against how agents actually fail in prod.
+Log4Shell 5 years later: What we learned, and what we’re still getting wrong: we file this against the daily watch — relevant if it's in your stack.
+Meet Wiz Dev Companion, security that works inside your coding agent: we file this against the daily watch — relevant if it's in your stack.
+CVE-2026-93632 — Breaking the Document-Service Boundary: SSRF and: patch Breaking the Document-Service Boundary: SSRF and immediately — RCE exposure.
+CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Se: patch CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security and verify the fix held.
 
 That standard is what our sentinel is built on.
 
