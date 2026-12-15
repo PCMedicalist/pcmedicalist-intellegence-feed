@@ -1,0 +1,14 @@
+🧠 Engineering & Research Digest (Dec 14)
+
+White House memo NSPM-19 urges fed agencies to use SI to inventory assets: Learn: on our radar; correlate it with the rest of your feed.
+Booba Project: A New Extortion Group Targeting Healthcare: on our radar; correlate it with the rest of your feed.
+ZeroDay.Cloud 2026 Results: $810,000 Awarded Across 12 Confirmed Zero-Days: we escalate this to the KEV watch immediately.
+NIC Inventory Model: Vulnerability Data that Keeps Pace with Changing Networks: patch NIC Inventory Model: and verify the fix held.
+How critical infrastructure organizations can withstand, contain, and recover fr: we weigh this against how agents actually fail in prod.
+
+That standard is what our sentinel is built on.
+
+via PCMedicalist · pcmedicalist.com/intel
+Read the full briefing at app.pcmedicalist.com/intel 👇
+
+#CyberSecurity #InfoSec #CompSci

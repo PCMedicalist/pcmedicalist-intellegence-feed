@@ -1,0 +1,14 @@
+🔐 Daily Security & Standards Brief (Dec 14)
+
+New RFC Editor website is live: relevant if your stack touches the standard.
+IETF 125 Highlights: relevant if your stack touches the standard.
+Report from the  2026 RPC Retreat: we map this into our hardening baseline.
+A new suite of modern tools coming for editing and publishing RFCs: we map this into our hardening baseline.
+IETF Snapshot 2025: relevant if your stack touches the standard.
+
+That standard is what Blue-Team discipline is built on.
+
+via PCMedicalist · pcmedicalist.com/intel
+Read the full briefing at app.pcmedicalist.com/intel 👇
+
+#CyberSecurity #InfoSec

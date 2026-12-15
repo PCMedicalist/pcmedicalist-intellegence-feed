@@ -1,10 +1,10 @@
 🔐 Daily Security & Standards Brief (Dec 14)
 
-CVE-2026-80326 — Ping Identity PingIDM: patch Ping Identity PingIDM and verify the fix held.
-Suggested IETF 126 Sessions for Getting Familiar with New Topics: relevant if your stack touches the standard.
-IETF LLC Board Retreat 2026: relevant if your stack touches the standard.
-IETF Administration LLC 2025 Annual Financial Audit: relevant if your stack touches the standard.
 New RFC Editor website is live: relevant if your stack touches the standard.
+IETF 125 Highlights: relevant if your stack touches the standard.
+Report from the  2026 RPC Retreat: we map this into our hardening baseline.
+A new suite of modern tools coming for editing and publishing RFCs: we map this into our hardening baseline.
+IETF Snapshot 2025: relevant if your stack touches the standard.
 
 That standard is what Blue-Team discipline is built on.
 
