@@ -1,10 +1,10 @@
-🧠 Engineering & Research Digest (Dec 14)
+🧠 Engineering & Research Digest (Dec 15)
 
-White House memo NSPM-19 urges fed agencies to use SI to inventory assets: Learn: on our radar; correlate it with the rest of your feed.
-Booba Project: A New Extortion Group Targeting Healthcare: on our radar; correlate it with the rest of your feed.
-ZeroDay.Cloud 2026 Results: $810,000 Awarded Across 12 Confirmed Zero-Days: we escalate this to the KEV watch immediately.
-NIC Inventory Model: Vulnerability Data that Keeps Pace with Changing Networks: patch NIC Inventory Model: and verify the fix held.
 How critical infrastructure organizations can withstand, contain, and recover fr: we weigh this against how agents actually fail in prod.
+Log4Shell 5 years later: What we learned, and what we’re still getting wrong: we file this against the daily watch — relevant if it's in your stack.
+Meet Wiz Dev Companion, security that works inside your coding agent: we file this against the daily watch — relevant if it's in your stack.
+CVE-2026-93632 — Breaking the Document-Service Boundary: SSRF and: patch Breaking the Document-Service Boundary: SSRF and immediately — RCE exposure.
+New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign: we weigh this against how agents actually fail in prod.
 
 That standard is what our sentinel is built on.
 

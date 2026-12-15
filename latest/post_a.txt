@@ -1,4 +1,4 @@
-🔐 Daily Security & Standards Brief (Dec 14)
+🔐 Daily Security & Standards Brief (Dec 15)
 
 New RFC Editor website is live: relevant if your stack touches the standard.
 IETF 125 Highlights: relevant if your stack touches the standard.
