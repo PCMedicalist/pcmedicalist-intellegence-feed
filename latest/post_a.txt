@@ -1,9 +1,10 @@
 🔐 Daily Security & Standards Brief (Dec 15)
 
-New RFC Editor website is live: relevant if your stack touches the standard.
-IETF 125 Highlights: relevant if your stack touches the standard.
-Report from the  2026 RPC Retreat: we map this into our hardening baseline.
-A new suite of modern tools coming for editing and publishing RFCs: we map this into our hardening baseline.
+Launch of the IETF Community Survey 2026: relevant if your stack touches the standard.
+IETF Administration LLC 2027 Budget: relevant if your stack touches the standard.
+CVE-2026-142119 — ONLYOFFICE Workspace Insufficient Verification of Data Authenticity: patch ONLYOFFICE Workspace Insufficient Verification of Data Authenticity and verify the fix held.
+CVE-2026-123903 — Broadcom VMware vCenter Server: patch Broadcom VMware vCenter Server and verify the fix held.
+  ↳ Immediately patch affected VMware vCenter Server instances with the latest Broadcom release to remediate CVE-2026-123903
 IETF Snapshot 2025: relevant if your stack touches the standard.
 
 That standard is what Blue-Team discipline is built on.

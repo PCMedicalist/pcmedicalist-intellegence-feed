@@ -1,10 +1,10 @@
 🧠 Engineering & Research Digest (Dec 15)
 
+Oracle December 2026 Critical Security Patch Update Addresses 281 CVEs: we validate the fix against our change-control gate.
+NemesIIS Aftermath: What Attackers Ran on 6,000 IIS Servers, Seen Without an Age: we file this against the daily watch — relevant if it's in your stack.
+Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2: we weigh this against how agents actually fail in prod.
 How critical infrastructure organizations can withstand, contain, and recover fr: we weigh this against how agents actually fail in prod.
 Log4Shell 5 years later: What we learned, and what we’re still getting wrong: we file this against the daily watch — relevant if it's in your stack.
-Meet Wiz Dev Companion, security that works inside your coding agent: we file this against the daily watch — relevant if it's in your stack.
-CVE-2026-93632 — Breaking the Document-Service Boundary: SSRF and: patch Breaking the Document-Service Boundary: SSRF and immediately — RCE exposure.
-New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign: we weigh this against how agents actually fail in prod.
 
 That standard is what our sentinel is built on.
 

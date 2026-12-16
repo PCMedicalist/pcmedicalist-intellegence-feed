@@ -1,22 +1,23 @@
-# Latest Digest — 2026-12-15
+# Latest Digest — 2026-12-16
 
 > Rolling snapshot of the most recent PCMedicalist Intelligence Feed digest.
 > Source of truth lives in `digests/`. This file is regenerated every run.
 
-- **Date:** 2026-12-15
+- **Date:** 2026-12-16
 - **Feeds ingested:** 39
 - **Items raw → deduped:** 4258 → 4183
-- **Full digest:** `digests/2026/12/2026-12-15/`
+- **Full digest:** `digests/2026/12/2026-12-16/`
 
 ## Post A — Standards / Gov / Crypto / Vuln / Supply-Chain / AI-Sec
 
 ```
 🔐 Daily Security & Standards Brief (Dec 15)
 
-New RFC Editor website is live: relevant if your stack touches the standard.
-IETF 125 Highlights: relevant if your stack touches the standard.
-Report from the  2026 RPC Retreat: we map this into our hardening baseline.
-A new suite of modern tools coming for editing and publishing RFCs: we map this into our hardening baseline.
+Launch of the IETF Community Survey 2026: relevant if your stack touches the standard.
+IETF Administration LLC 2027 Budget: relevant if your stack touches the standard.
+CVE-2026-142119 — ONLYOFFICE Workspace Insufficient Verification of Data Authenticity: patch ONLYOFFICE Workspace Insufficient Verification of Data Authenticity and verify the fix held.
+CVE-2026-123903 — Broadcom VMware vCenter Server: patch Broadcom VMware vCenter Server and verify the fix held.
+  ↳ Immediately patch affected VMware vCenter Server instances with the latest Broadcom release to remediate CVE-2026-123903
 IETF Snapshot 2025: relevant if your stack touches the standard.
 
 That standard is what Blue-Team discipline is built on.
@@ -29,11 +30,11 @@ via PCMedicalist · pcmedicalist.com/intel
 ```
 🧠 Engineering & Research Digest (Dec 15)
 
+Oracle December 2026 Critical Security Patch Update Addresses 281 CVEs: we validate the fix against our change-control gate.
+NemesIIS Aftermath: What Attackers Ran on 6,000 IIS Servers, Seen Without an Age: we file this against the daily watch — relevant if it's in your stack.
+Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2: we weigh this against how agents actually fail in prod.
 How critical infrastructure organizations can withstand, contain, and recover fr: we weigh this against how agents actually fail in prod.
 Log4Shell 5 years later: What we learned, and what we’re still getting wrong: we file this against the daily watch — relevant if it's in your stack.
-Meet Wiz Dev Companion, security that works inside your coding agent: we file this against the daily watch — relevant if it's in your stack.
-CVE-2026-93632 — Breaking the Document-Service Boundary: SSRF and: patch Breaking the Document-Service Boundary: SSRF and immediately — RCE exposure.
-New Details Emerge on VAPOR PANDA&rsquo;s Ongoing Global ARTEX Campaign: we weigh this against how agents actually fail in prod.
 
 That standard is what our sentinel is built on.
 
