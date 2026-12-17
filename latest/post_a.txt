@@ -1,10 +1,10 @@
 🔐 Daily Security & Standards Brief (Dec 16)
 
-Launch of the IETF Community Survey 2026: relevant if your stack touches the standard.
-IETF Administration LLC 2027 Budget: relevant if your stack touches the standard.
-CVE-2026-142119 — ONLYOFFICE Workspace Insufficient Verification of Data Authenticity: patch ONLYOFFICE Workspace Insufficient Verification of Data Authenticity and verify the fix held.
-CVE-2026-123903 — Broadcom VMware vCenter Server: patch Broadcom VMware vCenter Server and verify the fix held.
-IETF Snapshot 2025: relevant if your stack touches the standard.
+Community Input on ISE Selection Criteria: Survey Results: worth a read if you ship against the spec.
+CVE-2022-32793 — Apple Multiple Products Out-of-Bounds Write: patch Apple Multiple Products Out-of-Bounds Write and verify the fix held.
+CVE-2022-26771 — Apple Multiple Products Out-of-Bounds Write: patch Apple Multiple Products Out-of-Bounds Write and verify the fix held.
+CVE-2024-3157 — Google Chromium Out-of-Bounds Write: patch Google Chromium Out-of-Bounds Write and verify the fix held.
+CVE-2026-120017 — SAP NetWeaver AS ABAP and ABAP Platform: patch SAP NetWeaver AS ABAP and ABAP Platform and verify the fix held.
 
 That standard is what Blue-Team discipline is built on.
 

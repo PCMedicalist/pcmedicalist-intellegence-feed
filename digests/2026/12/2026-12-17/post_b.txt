@@ -1,0 +1,15 @@
+🧠 Engineering & Research Digest (Dec 16)
+
+The Future of OAuth Threats: on our radar; correlate it with the rest of your feed.
+  ↳ ENFORCEMENT SENTENCE
+CVE-2026-131524 — CVE-2026-131524, Critical RCE: patch CVE-2026-131524, Critical RCE immediately — RCE exposure.
+Collaborating with Google DeepMind on Gemini Titanium, a frontier cybersecurity : we weigh this against how agents actually fail in prod.
+Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak: we weigh this against how agents actually fail in prod.
+Tenable One achieves FedRAMP High “In Process” designation, with final authoriza: we file this against the daily watch — relevant if it's in your stack.
+
+That standard is what our sentinel is built on.
+
+via PCMedicalist · pcmedicalist.com/intel
+Read the full briefing at app.pcmedicalist.com/intel 👇
+
+#InfoSec #CompSci

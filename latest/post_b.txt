@@ -1,14 +1,15 @@
 🧠 Engineering & Research Digest (Dec 16)
 
-Bridging PR and cyber research with Blake Thompson Heuer: worth folding into your daily threat-watch if it touches your stack.
-CVE-2026-127506 — Oracle24Shell (CVE-2026-127507): Frequently asked questions about: patch Oracle24Shell (CVE-2026-127507): Frequently asked questions about immediately — RCE exposure.
-CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture: worth folding into your daily threat-watch if it touches your stack.
-How critical infrastructure organizations can withstand, contain, and recover fr: we weigh this against how agents actually fail in prod.
-Meet Wiz Dev Companion, security that works inside your coding agent: we file this against the daily watch — relevant if it's in your stack.
+The Future of OAuth Threats: on our radar; correlate it with the rest of your feed.
+  ↳ ENFORCEMENT SENTENCE
+CVE-2026-131524 — CVE-2026-131524, Critical RCE: patch CVE-2026-131524, Critical RCE immediately — RCE exposure.
+Collaborating with Google DeepMind on Gemini Titanium, a frontier cybersecurity : we weigh this against how agents actually fail in prod.
+Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak: we weigh this against how agents actually fail in prod.
+Tenable One achieves FedRAMP High “In Process” designation, with final authoriza: we file this against the daily watch — relevant if it's in your stack.
 
 That standard is what our sentinel is built on.
 
 via PCMedicalist · pcmedicalist.com/intel
 Read the full briefing at app.pcmedicalist.com/intel 👇
 
-#CyberSecurity #InfoSec #CompSci
+#InfoSec #CompSci
