@@ -4,14 +4,14 @@
     <title>PCMedicalist Intelligence Feed</title>
     <link>https://github.com/PCMedicalist/pcmedicalist-intellegence-feed</link>
     <description>Daily security intelligence digests — PCMedicalist Intelligence Network</description>
-    <lastBuildDate>Thu, 17 Dec 2026 02:09:47 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:10:56 GMT</lastBuildDate>
     <generator>PCMedicalist</generator>
     <item>
       <title>Digest 2026-12-17</title>
       <link>https://github.com/PCMedicalist/pcmedicalist-intellegence-feed/raw/main/digests/2026/12/2026-12-17/posts.json</link>
       <guid isPermaLink="false">2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 02:09:47 GMT</pubDate>
-      <description>🔐 Daily Security &amp; Standards Brief (Dec 16)
+      <pubDate>Thu, 17 Dec 2026 12:10:56 GMT</pubDate>
+      <description>🔐 Daily Security &amp; Standards Brief (Dec 17)
 
 Community Input on ISE Selection Criteria: Survey Results: worth a read if you ship against the spec.
 CVE-2022-32793 — Apple Multiple Products Out-of-Bounds Write: patch Apple Multiple Products Out-of-Bounds Write and verify the fix held.
@@ -23,10 +23,10 @@ That standard is what Blue-Team discipline is built on.
 
 via PCMedicalist · pcmedicalist.com/intel
 
-🧠 Engineering &amp; Research Digest (Dec 16)
+🧠 Engineering &amp; Research Digest (Dec 17)
 
 The Future of OAuth Threats: on our radar; correlate it with the rest of your feed.
-  ↳ ENFORCEMENT SENTENCE
+  ↳ Enforce PKCE, rotate tokens frequently, and monitor for suspicious redirect URI patterns to mitigate emerging OAuth token theft and phishing vectors
 CVE-2026-131524 — CVE-2026-131524, Critical RCE: patch CVE-2026-131524, Critical RCE immediately — RCE exposure.
 Collaborating with Google DeepMind on Gemini Titanium, a frontier cybersecurity : we weigh this against how agents actually fail in prod.
 Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak: we weigh this against how agents actually fail in prod.

@@ -1,4 +1,4 @@
-🔐 Daily Security & Standards Brief (Dec 16)
+🔐 Daily Security & Standards Brief (Dec 17)
 
 Community Input on ISE Selection Criteria: Survey Results: worth a read if you ship against the spec.
 CVE-2022-32793 — Apple Multiple Products Out-of-Bounds Write: patch Apple Multiple Products Out-of-Bounds Write and verify the fix held.
