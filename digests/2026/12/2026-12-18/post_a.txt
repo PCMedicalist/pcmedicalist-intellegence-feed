@@ -1,0 +1,16 @@
+🔐 Daily Security & Standards Brief (Dec 17)
+
+CVE-2026-151754 — Barracuda Email Security Gateway: sanitize inputs and patch Barracuda Email Security Gateway.
+CVE-2026-154269 — Drupal Core Missing Authorization: patch Drupal Core Missing Authorization and verify the fix held.
+CVE-2026-133146 — Ping Identity PingAM Incomplete List of Disallowed Inputs: patch Ping Identity PingAM Incomplete List of Disallowed Inputs and verify the fix held.
+  ↳ Immediately upgrade Ping Identity PingAM to the latest patched version to remediate CVE-2026-133146 input validation bypass
+Community Input on ISE Selection Criteria: Survey Results: worth a read if you ship against the spec.
+CVE-2022-32793 — Apple Multiple Products Out-of-Bounds Write: patch Apple Multiple Products Out-of-Bounds Write and verify the fix held.
+  ↳ Immediately apply macOS security updates to remediate CVE-2022-32793 out-of-bounds write vulnerability
+
+That standard is what Blue-Team discipline is built on.
+
+via PCMedicalist · pcmedicalist.com/intel
+Read the full briefing at app.pcmedicalist.com/intel 👇
+
+#CyberSecurity #InfoSec
