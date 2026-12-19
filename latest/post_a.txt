@@ -1,10 +1,11 @@
 🔐 Daily Security & Standards Brief (Dec 18)
 
-CVE-2026-151754 — Barracuda Email Security Gateway: sanitize inputs and patch Barracuda Email Security Gateway.
-CVE-2026-154269 — Drupal Core Missing Authorization: patch Drupal Core Missing Authorization and verify the fix held.
-CVE-2026-133146 — Ping Identity PingAM Incomplete List of Disallowed Inputs: patch Ping Identity PingAM Incomplete List of Disallowed Inputs and verify the fix held.
-Community Input on ISE Selection Criteria: Survey Results: worth a read if you ship against the spec.
-CVE-2022-32793 — Apple Multiple Products Out-of-Bounds Write: patch Apple Multiple Products Out-of-Bounds Write and verify the fix held.
+CVE-2026-152070 — Acronis Backup: patch Acronis Backup and verify the fix held.
+CVE-2026-152079 — Acronis Backup: sanitize inputs and patch Acronis Backup.
+CVE-2026-146888 — Mitel MiCollab: sanitize inputs and patch Mitel MiCollab.
+  ↳ Immediately upgrade Mitel MiCollab OS to the latest patched version to remediate CVE-2026-146888 and prevent command injection exploitation
+CVE-2026-146879 — Mitel MiCollab Use of Hard-coded Credentials: patch Mitel MiCollab Use of Hard-coded Credentials and verify the fix held.
+CVE-2026-146868 — Mitel MiCollab and MiVoice: restrict file uploads and validate types on Mitel MiCollab and MiVoice.
 
 That standard is what Blue-Team discipline is built on.
 
