@@ -5,19 +5,19 @@
 
 - **Date:** 2026-12-20
 - **Feeds ingested:** 39
-- **Items raw → deduped:** 3444 → 3372
+- **Items raw → deduped:** 3444 → 3371
 - **Full digest:** `digests/2026/12/2026-12-20/`
 
 ## Post A — Standards / Gov / Crypto / Vuln / Supply-Chain / AI-Sec
 
 ```
-🔐 Daily Security & Standards Brief (Dec 19)
+🔐 Daily Security & Standards Brief (Dec 20)
 
 CVE-2026-152070 — Acronis Backup: patch Acronis Backup and verify the fix held.
+  ↳ Update Acronis Backup immediately to the latest patched version to mitigate improper authorization risks and block unauthorized data access
 CVE-2026-152079 — Acronis Backup: sanitize inputs and patch Acronis Backup.
-  ↳ Immediately upgrade Acronis Backup OS to the latest patched version to mitigate command injection risks associated with CVE-2026-152079
 CVE-2026-146888 — Mitel MiCollab: sanitize inputs and patch Mitel MiCollab.
-  ↳ Immediately apply the official Mitel MiCollab OS security update and monitor system logs for unauthorized command execution attempts until patched
+  ↳ Immediately upgrade Mitel MiCollab OS to the latest patched release to mitigate CVE-2026-146888 command injection risks
 CVE-2026-146879 — Mitel MiCollab Use of Hard-coded Credentials: patch Mitel MiCollab Use of Hard-coded Credentials and verify the fix held.
 CVE-2026-146868 — Mitel MiCollab and MiVoice: restrict file uploads and validate types on Mitel MiCollab and MiVoice.
 
@@ -29,7 +29,7 @@ via PCMedicalist · pcmedicalist.com/intel
 ## Post B — CS / News / Vendor / Dev / Community
 
 ```
-🧠 Engineering & Research Digest (Dec 19)
+🧠 Engineering & Research Digest (Dec 20)
 
 The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral : we map this into the identity-front-door controls.
 Investigate AI Threats with Falcon Guardian and CrowdStrike MCP: we weigh this against how agents actually fail in prod.

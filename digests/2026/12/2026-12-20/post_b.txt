@@ -1,4 +1,4 @@
-🧠 Engineering & Research Digest (Dec 19)
+🧠 Engineering & Research Digest (Dec 20)
 
 The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral : we map this into the identity-front-door controls.
 Investigate AI Threats with Falcon Guardian and CrowdStrike MCP: we weigh this against how agents actually fail in prod.
