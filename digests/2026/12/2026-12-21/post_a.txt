@@ -1,9 +1,10 @@
-🔐 Daily Security & Standards Brief (Dec 20)
+🔐 Daily Security & Standards Brief (Dec 21)
 
 CVE-2026-152070 — Acronis Backup: patch Acronis Backup and verify the fix held.
-  ↳ Immediately update all Acronis Backup systems to the latest patched version to remediate this improper authorization vulnerability
 CVE-2026-152079 — Acronis Backup: sanitize inputs and patch Acronis Backup.
+  ↳ Upgrade Acronis Backup OS immediately to the latest patched version to remediate the command injection vulnerability and prevent remote code execution
 CVE-2026-146888 — Mitel MiCollab: sanitize inputs and patch Mitel MiCollab.
+  ↳ Immediately upgrade Mitel MiCollab OS to the latest patched version to remediate this command injection vulnerability and prevent remote code execution
 CVE-2026-146879 — Mitel MiCollab Use of Hard-coded Credentials: patch Mitel MiCollab Use of Hard-coded Credentials and verify the fix held.
 CVE-2026-146868 — Mitel MiCollab and MiVoice: restrict file uploads and validate types on Mitel MiCollab and MiVoice.
 
