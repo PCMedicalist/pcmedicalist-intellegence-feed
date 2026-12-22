@@ -1,10 +1,11 @@
-🔐 Daily Security & Standards Brief (Dec 21)
+🔐 Daily Security & Standards Brief (Dec 22)
 
 IETF 127 post-meeting survey: what we heard: we map this into our hardening baseline.
 CVE-2026-152070 — Acronis Backup: patch Acronis Backup and verify the fix held.
 CVE-2026-152079 — Acronis Backup: sanitize inputs and patch Acronis Backup.
+  ↳ Immediately upgrade Acronis Backup OS to the patched version and restrict administrative access to prevent unauthorized command execution
 CVE-2026-146888 — Mitel MiCollab: sanitize inputs and patch Mitel MiCollab.
-  ↳ Patch Mitel MiCollab OS immediately using the vendor-provided fix for CVE-2026-146888 to prevent remote code execution via command injection
+  ↳ Immediately upgrade Mitel MiCollab OS to the latest patched version to remediate CVE-2026-146888 command injection vulnerability
 CVE-2026-146879 — Mitel MiCollab Use of Hard-coded Credentials: patch Mitel MiCollab Use of Hard-coded Credentials and verify the fix held.
 
 That standard is what Blue-Team discipline is built on.
