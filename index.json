@@ -1097,5 +1097,12 @@
     "posts": "digests/2026/12/2026-12-21/posts.json",
     "feed": "digests/2026/12/2026-12-21/feed.json",
     "pushed_at": "2026-12-21T12:09:44.474554+00:00"
+  },
+  {
+    "date": "2026-12-22",
+    "path": "digests/2026/12/2026-12-22",
+    "posts": "digests/2026/12/2026-12-22/posts.json",
+    "feed": "digests/2026/12/2026-12-22/feed.json",
+    "pushed_at": "2026-12-22T02:10:36.110799+00:00"
   }
 ]
