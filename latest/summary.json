@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "social_owner": "creative_studio",
   "social_publishing": "delegated",
   "feeds_total": 39,
-  "items_raw": 3451,
-  "items_deduped": 3379,
+  "items_raw": 3454,
+  "items_deduped": 3383,
   "per_feed": {
     "IETF Blog": 612,
     "W3C News": 0,
@@ -39,17 +39,17 @@
     "CISA KEV Vulns": 50,
     "SLSA": 0,
     "OpenSSF Main": 10,
-    "OpenAI Research": 1487,
+    "OpenAI Research": 1490,
     "Hugging Face Blog": 100,
     "Hacker News": 30,
     "Lobsters": 25,
     "r/netsec": 0,
     "Bankr Launches": 50
   },
-  "post_a_len": 827,
-  "post_b_len": 1204,
-  "post_a_x_len": 185,
-  "post_b_x_len": 243,
+  "post_a_len": 836,
+  "post_b_len": 1184,
+  "post_a_x_len": 231,
+  "post_b_x_len": 258,
   "buffer_a_x": {
     "dry_run": false,
     "success": null
