@@ -1,0 +1,15 @@
+🔐 Daily Security & Standards Brief (Dec 22)
+
+CVE-2026-138442 — ServiceNow AI Platform Unsafe Reflection: patch ServiceNow AI Platform Unsafe Reflection and verify the fix held.
+CVE-2026-145459 — Apple iOS and iPadOS: parameterize queries and patch Apple iOS and iPadOS.
+IETF 127 post-meeting survey: what we heard: we map this into our hardening baseline.
+CVE-2026-152070 — Acronis Backup: patch Acronis Backup and verify the fix held.
+CVE-2026-152079 — Acronis Backup: sanitize inputs and patch Acronis Backup.
+  ↳ Upgrade all Acronis Backup OS deployments immediately to the vendor-provided patch resolving CVE-2026-152079 command injection vulnerability
+
+That standard is what Blue-Team discipline is built on.
+
+via PCMedicalist · pcmedicalist.com/intel
+Read the full briefing at app.pcmedicalist.com/intel 👇
+
+#CyberSecurity #InfoSec

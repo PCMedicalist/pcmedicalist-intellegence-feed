@@ -1,0 +1,15 @@
+🧠 Engineering & Research Digest (Dec 22)
+
+A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC: we file this against the daily watch — relevant if it's in your stack.
+CVE-2026-113805 — CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs: patch CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs and verify the fix held.
+  ↳ Immediately patch all ScanWorkX .NET instances to the latest version to remediate CVE-2026-113805, CVE-2026-113806, and CVE-2026-113807
+Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensiv: we weigh this against how agents actually fail in prod.
+Frontier AI keeps getting better at prioritizing attack paths: What Tenable lear: we weigh this against how agents actually fail in prod.
+Inside an ARTEX Operator Workflow: How Automation Scales Credential Theft and Fo: we file this against the daily watch — relevant if it's in your stack.
+
+That standard is what our sentinel is built on.
+
+via PCMedicalist · pcmedicalist.com/intel
+Read the full briefing at app.pcmedicalist.com/intel 👇
+
+#CyberSecurity #InfoSec #CompSci
