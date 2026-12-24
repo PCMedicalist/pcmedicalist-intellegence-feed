@@ -4,8 +4,39 @@
     <title>PCMedicalist Intelligence Feed</title>
     <link>https://github.com/PCMedicalist/pcmedicalist-intellegence-feed</link>
     <description>Daily security intelligence digests — PCMedicalist Intelligence Network</description>
-    <lastBuildDate>Wed, 23 Dec 2026 12:11:46 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:09:43 GMT</lastBuildDate>
     <generator>PCMedicalist</generator>
+    <item>
+      <title>Digest 2026-12-24</title>
+      <link>https://github.com/PCMedicalist/pcmedicalist-intellegence-feed/raw/main/digests/2026/12/2026-12-24/posts.json</link>
+      <guid isPermaLink="false">2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 02:09:43 GMT</pubDate>
+      <description>🔐 Daily Security &amp; Standards Brief (Dec 23)
+
+Building the agentic AI framework: we weigh this against how agents actually fail in prod.
+CVE-2026-156442 — Quantum CatDV Server: patch Quantum CatDV Server and verify the fix held.
+CVE-2026-156441 — Quantum CatDV Server: enforce auth on the exposed function in Quantum CatDV Server.
+CVE-2026-125615 — Six Apart Movable Type: sanitize inputs and patch Six Apart Movable Type.
+CVE-2026-144980 — Six Apart Movable Type Observable Discrepancy: patch Six Apart Movable Type Observable Discrepancy and verify the fix held.
+  ↳ Upgrade all affected Six Apart Movable Type installations to the latest patched version immediately to mitigate CVE-2026-144980
+
+That standard is what Blue-Team discipline is built on.
+
+via PCMedicalist · pcmedicalist.com/intel
+
+🧠 Engineering &amp; Research Digest (Dec 23)
+
+2026 Wrapped: Unit 42 Insights Edition: on our radar; correlate it with the rest of your feed.
+Cyber Incident Velocity in the Age of AI-Enabled Attackers: we weigh this against how agents actually fail in prod.
+Oh SnApigee! How a vulnerability chain left customer data exposed in Google Clou: patch Oh SnApigee! How a and verify the fix held.
+Santa’s Second List: Which AI Agents Are Naughty or Nice?: we weigh this against how agents actually fail in prod.
+ARTEX Has Called In Your Access Debt: worth folding into your daily threat-watch if it touches your stack.
+  ↳ Block sender domains and URLs associated with ARTEX access debt phishing campaigns and educate users to recognize this social engineering pretext
+
+That standard is what our sentinel is built on.
+
+via PCMedicalist · pcmedicalist.com/intel</description>
+    </item>
     <item>
       <title>Digest 2026-12-23</title>
       <link>https://github.com/PCMedicalist/pcmedicalist-intellegence-feed/raw/main/digests/2026/12/2026-12-23/posts.json</link>

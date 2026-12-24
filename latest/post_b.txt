@@ -1,10 +1,11 @@
 🧠 Engineering & Research Digest (Dec 23)
 
-A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC: we file this against the daily watch — relevant if it's in your stack.
-CVE-2026-113805 — CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs: patch CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs and verify the fix held.
-Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensiv: we weigh this against how agents actually fail in prod.
-Frontier AI keeps getting better at prioritizing attack paths: What Tenable lear: we weigh this against how agents actually fail in prod.
-Inside an ARTEX Operator Workflow: How Automation Scales Credential Theft and Fo: we file this against the daily watch — relevant if it's in your stack.
+2026 Wrapped: Unit 42 Insights Edition: on our radar; correlate it with the rest of your feed.
+Cyber Incident Velocity in the Age of AI-Enabled Attackers: we weigh this against how agents actually fail in prod.
+Oh SnApigee! How a vulnerability chain left customer data exposed in Google Clou: patch Oh SnApigee! How a and verify the fix held.
+Santa’s Second List: Which AI Agents Are Naughty or Nice?: we weigh this against how agents actually fail in prod.
+ARTEX Has Called In Your Access Debt: worth folding into your daily threat-watch if it touches your stack.
+  ↳ Block sender domains and URLs associated with ARTEX access debt phishing campaigns and educate users to recognize this social engineering pretext
 
 That standard is what our sentinel is built on.
 
