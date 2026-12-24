@@ -1,11 +1,11 @@
-🧠 Engineering & Research Digest (Dec 23)
+🧠 Engineering & Research Digest (Dec 24)
 
 2026 Wrapped: Unit 42 Insights Edition: on our radar; correlate it with the rest of your feed.
 Cyber Incident Velocity in the Age of AI-Enabled Attackers: we weigh this against how agents actually fail in prod.
 Oh SnApigee! How a vulnerability chain left customer data exposed in Google Clou: patch Oh SnApigee! How a and verify the fix held.
 Santa’s Second List: Which AI Agents Are Naughty or Nice?: we weigh this against how agents actually fail in prod.
 ARTEX Has Called In Your Access Debt: worth folding into your daily threat-watch if it touches your stack.
-  ↳ Block sender domains and URLs associated with ARTEX access debt phishing campaigns and educate users to recognize this social engineering pretext
+  ↳ Block the sender, ignore all links and attachments, and report this fraudulent message as phishing to your security team immediately
 
 That standard is what our sentinel is built on.
 
