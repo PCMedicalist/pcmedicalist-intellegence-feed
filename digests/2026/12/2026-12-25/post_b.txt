@@ -1,11 +1,11 @@
-🧠 Engineering & Research Digest (Dec 24)
+🧠 Engineering & Research Digest (Dec 25)
 
+CVE-2024-3094 — CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor: patch CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor and verify the fix held.
+CVE-2023-2533 — Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities: patch Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities and verify the fix held.
 2026 Wrapped: Unit 42 Insights Edition: on our radar; correlate it with the rest of your feed.
 Cyber Incident Velocity in the Age of AI-Enabled Attackers: we weigh this against how agents actually fail in prod.
-  ↳ Immediately update incident response playbooks and enhance automated detection capabilities to counteract the increased velocity of AI-enabled attacks
+  ↳ Implement automated response playbooks and refresh detection signatures to counteract AI-accelerated attack velocity and reduce dwell time
 Oh SnApigee! How a vulnerability chain left customer data exposed in Google Clou: patch Oh SnApigee! How a and verify the fix held.
-Santa’s Second List: Which AI Agents Are Naughty or Nice?: we weigh this against how agents actually fail in prod.
-ARTEX Has Called In Your Access Debt: worth folding into your daily threat-watch if it touches your stack.
 
 That standard is what our sentinel is built on.
 
