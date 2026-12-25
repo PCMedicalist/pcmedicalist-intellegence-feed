@@ -2,10 +2,10 @@
 
 2026 Wrapped: Unit 42 Insights Edition: on our radar; correlate it with the rest of your feed.
 Cyber Incident Velocity in the Age of AI-Enabled Attackers: we weigh this against how agents actually fail in prod.
+  ↳ Immediately update incident response playbooks and enhance automated detection capabilities to counteract the increased velocity of AI-enabled attacks
 Oh SnApigee! How a vulnerability chain left customer data exposed in Google Clou: patch Oh SnApigee! How a and verify the fix held.
 Santa’s Second List: Which AI Agents Are Naughty or Nice?: we weigh this against how agents actually fail in prod.
 ARTEX Has Called In Your Access Debt: worth folding into your daily threat-watch if it touches your stack.
-  ↳ Block the sender, ignore all links and attachments, and report this fraudulent message as phishing to your security team immediately
 
 That standard is what our sentinel is built on.
 
