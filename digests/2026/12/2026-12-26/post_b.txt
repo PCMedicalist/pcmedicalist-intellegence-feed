@@ -1,0 +1,14 @@
+🧠 Engineering & Research Digest (Dec 25)
+
+CVE-2024-3094 — CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor: patch CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor and verify the fix held.
+CVE-2023-2533 — Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities: patch Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities and verify the fix held.
+2026 Wrapped: Unit 42 Insights Edition: on our radar; correlate it with the rest of your feed.
+Cyber Incident Velocity in the Age of AI-Enabled Attackers: we weigh this against how agents actually fail in prod.
+Oh SnApigee! How a vulnerability chain left customer data exposed in Google Clou: patch Oh SnApigee! How a and verify the fix held.
+
+That standard is what our sentinel is built on.
+
+via PCMedicalist · pcmedicalist.com/intel
+Read the full briefing at app.pcmedicalist.com/intel 👇
+
+#CyberSecurity #InfoSec #CompSci

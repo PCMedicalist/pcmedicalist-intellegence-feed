@@ -4,7 +4,6 @@ CVE-2024-3094 — CVE-2026-159651: Frequently asked questions about the anacron 
 CVE-2023-2533 — Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities: patch Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities and verify the fix held.
 2026 Wrapped: Unit 42 Insights Edition: on our radar; correlate it with the rest of your feed.
 Cyber Incident Velocity in the Age of AI-Enabled Attackers: we weigh this against how agents actually fail in prod.
-  ↳ Implement automated response playbooks and refresh detection signatures to counteract AI-accelerated attack velocity and reduce dwell time
 Oh SnApigee! How a vulnerability chain left customer data exposed in Google Clou: patch Oh SnApigee! How a and verify the fix held.
 
 That standard is what our sentinel is built on.
