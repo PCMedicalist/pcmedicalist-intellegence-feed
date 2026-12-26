@@ -4,14 +4,14 @@
     <title>PCMedicalist Intelligence Feed</title>
     <link>https://github.com/PCMedicalist/pcmedicalist-intellegence-feed</link>
     <description>Daily security intelligence digests — PCMedicalist Intelligence Network</description>
-    <lastBuildDate>Sat, 26 Dec 2026 02:09:31 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:10:29 GMT</lastBuildDate>
     <generator>PCMedicalist</generator>
     <item>
       <title>Digest 2026-12-26</title>
       <link>https://github.com/PCMedicalist/pcmedicalist-intellegence-feed/raw/main/digests/2026/12/2026-12-26/posts.json</link>
       <guid isPermaLink="false">2026-12-26</guid>
-      <pubDate>Sat, 26 Dec 2026 02:09:31 GMT</pubDate>
-      <description>🔐 Daily Security &amp; Standards Brief (Dec 25)
+      <pubDate>Sat, 26 Dec 2026 12:10:29 GMT</pubDate>
+      <description>🔐 Daily Security &amp; Standards Brief (Dec 26)
 
 Building the agentic AI framework: we weigh this against how agents actually fail in prod.
 CVE-2026-156442 — Quantum CatDV Server: patch Quantum CatDV Server and verify the fix held.
@@ -23,7 +23,7 @@ That standard is what Blue-Team discipline is built on.
 
 via PCMedicalist · pcmedicalist.com/intel
 
-🧠 Engineering &amp; Research Digest (Dec 25)
+🧠 Engineering &amp; Research Digest (Dec 26)
 
 CVE-2024-3094 — CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor: patch CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor and verify the fix held.
 CVE-2023-2533 — Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities: patch Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities and verify the fix held.

@@ -1,4 +1,4 @@
-🔐 Daily Security & Standards Brief (Dec 25)
+🔐 Daily Security & Standards Brief (Dec 26)
 
 Building the agentic AI framework: we weigh this against how agents actually fail in prod.
 CVE-2026-156442 — Quantum CatDV Server: patch Quantum CatDV Server and verify the fix held.

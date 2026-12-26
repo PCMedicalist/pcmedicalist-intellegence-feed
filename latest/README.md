@@ -5,13 +5,13 @@
 
 - **Date:** 2026-12-26
 - **Feeds ingested:** 39
-- **Items raw → deduped:** 3459 → 3386
+- **Items raw → deduped:** 3459 → 3387
 - **Full digest:** `digests/2026/12/2026-12-26/`
 
 ## Post A — Standards / Gov / Crypto / Vuln / Supply-Chain / AI-Sec
 
 ```
-🔐 Daily Security & Standards Brief (Dec 25)
+🔐 Daily Security & Standards Brief (Dec 26)
 
 Building the agentic AI framework: we weigh this against how agents actually fail in prod.
 CVE-2026-156442 — Quantum CatDV Server: patch Quantum CatDV Server and verify the fix held.
@@ -27,7 +27,7 @@ via PCMedicalist · pcmedicalist.com/intel
 ## Post B — CS / News / Vendor / Dev / Community
 
 ```
-🧠 Engineering & Research Digest (Dec 25)
+🧠 Engineering & Research Digest (Dec 26)
 
 CVE-2024-3094 — CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor: patch CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor and verify the fix held.
 CVE-2023-2533 — Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities: patch Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities and verify the fix held.
