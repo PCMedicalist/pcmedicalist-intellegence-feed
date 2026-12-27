@@ -1,12 +1,12 @@
-# Latest Digest — 2026-12-26
+# Latest Digest — 2026-12-27
 
 > Rolling snapshot of the most recent PCMedicalist Intelligence Feed digest.
 > Source of truth lives in `digests/`. This file is regenerated every run.
 
-- **Date:** 2026-12-26
+- **Date:** 2026-12-27
 - **Feeds ingested:** 39
 - **Items raw → deduped:** 3459 → 3387
-- **Full digest:** `digests/2026/12/2026-12-26/`
+- **Full digest:** `digests/2026/12/2026-12-27/`
 
 ## Post A — Standards / Gov / Crypto / Vuln / Supply-Chain / AI-Sec
 
