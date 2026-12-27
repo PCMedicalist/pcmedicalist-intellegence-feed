@@ -5,19 +5,20 @@
 
 - **Date:** 2026-12-27
 - **Feeds ingested:** 39
-- **Items raw → deduped:** 3459 → 3387
+- **Items raw → deduped:** 3459 → 3388
 - **Full digest:** `digests/2026/12/2026-12-27/`
 
 ## Post A — Standards / Gov / Crypto / Vuln / Supply-Chain / AI-Sec
 
 ```
-🔐 Daily Security & Standards Brief (Dec 26)
+🔐 Daily Security & Standards Brief (Dec 27)
 
 Building the agentic AI framework: we weigh this against how agents actually fail in prod.
 CVE-2026-156442 — Quantum CatDV Server: patch Quantum CatDV Server and verify the fix held.
 CVE-2026-156441 — Quantum CatDV Server: enforce auth on the exposed function in Quantum CatDV Server.
 CVE-2026-125615 — Six Apart Movable Type: sanitize inputs and patch Six Apart Movable Type.
 CVE-2026-144980 — Six Apart Movable Type Observable Discrepancy: patch Six Apart Movable Type Observable Discrepancy and verify the fix held.
+  ↳ UPDATE ALL SIX APART MOVABLE TYPE INSTANCES TO THE LATEST PATCHED VERSION IMMEDIATELY TO REMEDIATE CVE-2026-144980
 
 That standard is what Blue-Team discipline is built on.
 
@@ -27,7 +28,7 @@ via PCMedicalist · pcmedicalist.com/intel
 ## Post B — CS / News / Vendor / Dev / Community
 
 ```
-🧠 Engineering & Research Digest (Dec 26)
+🧠 Engineering & Research Digest (Dec 27)
 
 CVE-2024-3094 — CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor: patch CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor and verify the fix held.
 CVE-2023-2533 — Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities: patch Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities and verify the fix held.

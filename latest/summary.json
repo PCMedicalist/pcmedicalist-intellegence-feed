@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "social_owner": "creative_studio",
   "social_publishing": "delegated",
   "feeds_total": 39,
   "items_raw": 3459,
-  "items_deduped": 3387,
+  "items_deduped": 3388,
   "per_feed": {
     "IETF Blog": 613,
     "W3C News": 0,
