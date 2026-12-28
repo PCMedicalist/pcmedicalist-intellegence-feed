@@ -1,8 +1,8 @@
-🧠 Engineering & Research Digest (Dec 27)
+🧠 Engineering & Research Digest (Dec 28)
 
 CVE-2024-3094 — CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor: patch CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor and verify the fix held.
 CVE-2023-2533 — Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities: patch Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities and verify the fix held.
-  ↳ Immediately patch PaperCut NG/MF systems on Linux and Windows to address CVE-2023-2533 zero-day vulnerabilities per vendor advisories
+  ↳ Immediately apply vendor patches for PaperCut NG/MF to mitigate CVE-2023-2533 risks on Linux and Windows environments
 2026 Wrapped: Unit 42 Insights Edition: on our radar; correlate it with the rest of your feed.
 Cyber Incident Velocity in the Age of AI-Enabled Attackers: we weigh this against how agents actually fail in prod.
 Oh SnApigee! How a vulnerability chain left customer data exposed in Google Clou: patch Oh SnApigee! How a and verify the fix held.
