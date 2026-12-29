@@ -1,11 +1,10 @@
 🧠 Engineering & Research Digest (Dec 28)
 
+Abuse With RMMs: The Needle in a Haystack: worth folding into your daily threat-watch if it touches your stack.
+CrowdStrike Named a Visionary Leader in Two 2026 Frost Radar&trade; Reports for : worth folding into your daily threat-watch if it touches your stack.
 CVE-2024-3094 — CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor: patch CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor and verify the fix held.
 CVE-2023-2533 — Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities: patch Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities and verify the fix held.
-  ↳ Immediately apply vendor patches for PaperCut NG/MF to mitigate CVE-2023-2533 risks on Linux and Windows environments
 2026 Wrapped: Unit 42 Insights Edition: on our radar; correlate it with the rest of your feed.
-Cyber Incident Velocity in the Age of AI-Enabled Attackers: we weigh this against how agents actually fail in prod.
-Oh SnApigee! How a vulnerability chain left customer data exposed in Google Clou: patch Oh SnApigee! How a and verify the fix held.
 
 That standard is what our sentinel is built on.
 
