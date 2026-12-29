@@ -1,4 +1,4 @@
-🔐 Daily Security & Standards Brief (Dec 28)
+🔐 Daily Security & Standards Brief (Dec 29)
 
 CVE-2026-152654 — SonicWall SMA1000 Appliances Authentication: patch SonicWall SMA1000 Appliances Authentication and verify the fix held.
 CVE-2026-139968 — Six Apart Movable Type Code: patch Six Apart Movable Type Code and verify the fix held.

@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "social_owner": "creative_studio",
   "social_publishing": "delegated",
   "feeds_total": 39,
   "items_raw": 3459,
-  "items_deduped": 3385,
+  "items_deduped": 3388,
   "per_feed": {
     "IETF Blog": 613,
     "W3C News": 0,
@@ -46,10 +46,10 @@
     "r/netsec": 0,
     "Bankr Launches": 50
   },
-  "post_a_len": 853,
-  "post_b_len": 1113,
-  "post_a_x_len": 190,
-  "post_b_x_len": 328,
+  "post_a_len": 793,
+  "post_b_len": 990,
+  "post_a_x_len": 237,
+  "post_b_x_len": 217,
   "buffer_a_x": {
     "dry_run": false,
     "success": null
