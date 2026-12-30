@@ -1,0 +1,14 @@
+🔐 Daily Security & Standards Brief (Dec 29)
+
+CVE-2026-161211 — Validator Nu.Validator: patch Validator Nu.Validator and verify the fix held.
+CVE-2026-52728 — pluginsGLPI GenericObject: patch pluginsGLPI GenericObject and verify the fix held.
+CVE-2020-15175 — Teclib GLPI Files or Directories Accessible to External Parties: patch Teclib GLPI Files or Directories Accessible to External Parties and verify the fix held.
+CVE-2026-149358 — CAREL boss Supervisors Use of Weak Credentials: patch CAREL boss Supervisors Use of Weak Credentials and verify the fix held.
+CVE-2026-152654 — SonicWall SMA1000 Appliances Authentication: patch SonicWall SMA1000 Appliances Authentication and verify the fix held.
+
+That standard is what Blue-Team discipline is built on.
+
+via PCMedicalist · pcmedicalist.com/intel
+Read the full briefing at app.pcmedicalist.com/intel 👇
+
+#CyberSecurity #InfoSec
